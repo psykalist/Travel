@@ -433,7 +433,7 @@ tr.ad-expired td { background:#fef7f7; }
 // against the official sites, rewrites the affected values, and bumps lastUpdated + LAST_VERIFIED.
 // ============================================================================
 const DATA = {
-  lastUpdated: "2026-11-17",
+  lastUpdated: "2026-12-21",
   eurToGbp: 0.85,                       // approx; refreshed weekly
 
   buses: {
@@ -552,21 +552,21 @@ const DATA = {
     }
   },
   // UK TRAIN TIMES — real Mon–Fri timetable (licensed RSP / Rail Delivery Group data,
-  // captured Aug 2026 via live-departures.info). Summer 2026 working timetable, valid to Sat 12 Dec 2026.
+  // re-captured 21 Dec 2026 via live-departures.info). Winter 2026/27 timetable, valid 13 Dec 2026 – Sat 15 May 2027.
   trainTimes: {
-    note: "Real Monday–Friday timetable (licensed RSP / Rail Delivery Group data) for Summer 2026 — valid until Sat 12 Dec 2026. Saturday & Sunday run a slightly reduced service; tap ‘live times’ for weekend/real-time.",
+    note: "Real Monday–Friday timetable (licensed RSP / Rail Delivery Group data) for Winter 2026/27 — valid from Sun 13 Dec 2026 until Sat 15 May 2027. Saturday & Sunday run a slightly reduced service; tap ‘live times’ for weekend/real-time.",
     bristol: {
       label: "Cheltenham Spa ⇄ Bristol Temple Meads · CrossCountry (XC ~40 min) & Great Western (GW ~1h05) · Mon–Fri. For Bristol Airport, change at Temple Meads for the Flyer A1.",
       mins: 50,   // Cheltenham⇄Bristol: XC ~40 min / GW ~1h05 — 50 is a representative mid (arrivals ~)
-      toDest: ["06:14","07:29","07:36","08:01","08:29","08:52","09:26","09:32","09:52","10:23","10:29","10:52","11:23","11:29","11:52","12:29","12:35","12:52","13:23","13:29","13:52","14:24","14:30","14:52","15:23","15:29","15:52","16:23","16:31","16:52","17:25","17:31","17:52","18:25","18:31","19:23","19:30","19:52","20:23","20:52","21:52","22:00","22:52","23:04"],
-      toPal:  ["06:08","06:25","06:35","07:00","07:33","08:01","08:33","08:38","09:00","09:33","09:39","10:00","10:33","10:38","11:00","11:33","11:38","12:00","12:32","12:38","13:00","13:30","13:39","14:00","14:33","14:39","15:00","15:30","15:39","16:00","16:33","16:38","17:00","17:33","17:38","18:00","18:32","18:40","18:55","19:33","20:33","21:00","22:18"],
+      toDest: ["06:14","07:29","07:36","08:01","08:29","08:52","09:25","09:32","09:52","10:23","10:29","10:52","11:23","11:29","11:52","12:29","12:35","12:52","13:23","13:29","13:52","14:24","14:30","14:52","15:23","15:29","15:52","16:23","16:31","16:52","17:25","17:31","17:52","18:25","18:31","19:23","19:30","19:52","20:23","20:52","21:52","22:00","22:52","23:04"],
+      toPal:  ["06:08","06:25","06:35","07:00","07:33","08:00","08:33","08:38","09:00","09:33","09:39","10:00","10:33","10:38","11:00","11:33","11:38","12:00","12:32","12:38","13:00","13:30","13:38","14:00","14:33","14:39","15:00","15:30","15:39","16:00","16:33","16:38","17:00","17:33","17:38","18:00","18:32","18:40","18:55","19:33","20:33","21:00","22:18"],
       note: "→ row = Cheltenham → Bristol Temple Meads (first 06:14, last 23:04). Return row = Bristol → Cheltenham (first 06:08, last 22:18). Mon–Fri; XC fastest (~40 min), GW ~1h05.",
       src: "https://live-departures.info/rail/timetable/Cheltenham-Spa/Bristol-Temple-Meads/"
     },
     birmingham: {
       label: "Cheltenham Spa ⇄ Birmingham New Street · CrossCountry (~43 min) · Mon–Fri. For Birmingham Airport, stay on to Birmingham International (Air-Rail Link).",
       mins: 45,   // Cheltenham⇄Birmingham New Street CrossCountry ~43 min
-      toDest: ["07:14","07:18","07:40","07:55","08:12","08:40","08:59","09:12","09:40","09:59","10:12","10:40","10:59","11:12","11:40","11:59","12:12","12:40","12:55","13:12","13:40","13:59","14:12","14:40","14:59","15:12","15:40","15:59","16:12","16:40","16:55","17:12","17:40","17:59","18:12","18:40","18:55","19:12","19:43","19:59","20:12","21:07","21:12","21:53","22:57","23:02"],
+      toDest: ["07:14","07:18","07:40","07:55","08:12","08:40","08:58","09:12","09:40","09:59","10:12","10:40","10:59","11:12","11:40","11:59","12:12","12:40","12:55","13:12","13:40","13:59","14:12","14:40","14:59","15:12","15:40","15:59","16:12","16:40","16:55","17:12","17:40","17:59","18:12","18:40","18:55","19:12","19:43","19:59","20:12","21:07","21:12","21:53","22:57","23:02"],
       toPal:  ["05:00","05:36","06:42","07:12","07:30","07:42","08:12","08:30","08:42","09:12","09:30","09:42","10:12","10:30","10:42","11:12","11:30","11:42","12:12","12:30","12:42","13:12","13:30","13:42","14:12","14:30","14:42","15:12","15:30","15:42","16:12","16:30","16:42","17:12","17:30","17:42","18:12","18:30","18:42","19:12","19:30","20:12","20:30","21:12","21:30","22:12"],
       note: "→ row = Cheltenham → Birmingham New Street (first 07:14, last 23:02). Return row = Birmingham → Cheltenham (first 05:00, last 22:12). Mon–Fri.",
       src: "https://live-departures.info/rail/timetable/Birmingham-New-Street/Cheltenham-Spa/"
@@ -591,8 +591,8 @@ const DATA = {
       src:"https://www.flightsfrom.com/GRO-BRS", note:"No winter flights (confirmed 17 Nov 2026). Summer 2027 rows are provisional (summer-2026 pattern) — confirm by end Feb 2027.", unconfirmed:true},
     {id:"fl_bcn",  label:"Barcelona ↔ Bristol / Birmingham flights (winter)", validFrom:"2026-10-25", validTo:"2027-03-27",
       src:"https://www.flightsfrom.com/BCN-BHX", note:"Winter 2026/27 schedule from FlightsFrom week data (sampled 22 Nov – 14 Mar), checked 17 Nov 2026. Times vary by week, shown as approx. Summer 2027 needs loading before 28 Mar."},
-    {id:"trains",  label:"UK rail · Bristol/Birmingham ↔ Cheltenham", validFrom:"2026-08-18", validTo:"2026-12-12",
-      src:"https://live-departures.info/rail/timetable/Cheltenham-Spa/Bristol-Temple-Meads/", note:"Real Mon–Fri timetable (licensed RSP/RDG data), re-checked 17 Nov 2026 — still the current timetable. The Dec 2026 timetable (from Sun 13 Dec) wasn't published there yet: re-pull just before 13 Dec."},
+    {id:"trains",  label:"UK rail · Bristol/Birmingham ↔ Cheltenham", validFrom:"2026-12-13", validTo:"2027-05-15",
+      src:"https://live-departures.info/rail/timetable/Cheltenham-Spa/Bristol-Temple-Meads/", note:"Real Mon–Fri Winter 2026/27 timetable (licensed RSP/RDG data), re-pulled 21 Dec 2026 — valid 13 Dec 2026 to 15 May 2027. Only minute-level changes vs summer (e.g. CNM→BRS 09:26→09:25, BRS→CNM 08:01→08:00 & 13:39→13:38, CNM→BHM 08:59→08:58); first/last trains unchanged."},
     {id:"fx",      label:"EUR → GBP exchange rate", validFrom:null, validTo:null,
       src:"", note:"Drifts continuously; ~0.85 in mid-Nov 2026"}
   ],
@@ -1568,8 +1568,8 @@ function renderInfoSources(){
 // (b) show each route's operating days, so a wrong one is spotted at a glance
 // instead of by trial-and-error. These are updated by the refresh task.
 const REFRESH_CADENCE = 'monthly';
-const LAST_VERIFIED   = '2026-11-17';   // last time a human/task re-verified sources; refresh task updates this
-const NEXT_VERIFIED   = '2026-12-10';   // next scheduled automated check
+const LAST_VERIFIED   = '2026-12-21';   // last time a human/task re-verified sources; refresh task updates this
+const NEXT_VERIFIED   = '2026-12-28';   // next scheduled automated check
 const DOWFULL = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 // which registry source backs each flight route (for expiry-aware warnings)
 const ROUTE_SRC = { gro_brs:'fl_gro', gro_bhx:'fl_gro', bcn_brs:'fl_bcn', bcn_bhx:'fl_bcn',
@@ -1659,8 +1659,9 @@ function renderAdmin(){
 }
 
 // ---- version control (shown in the header + footer; also mirrored in CHANGELOG.md) ----
-const VERSION = "3.24";
+const VERSION = "3.25";
 const CHANGELOG = [
+  ["3.25","2026-12-21","<b>UK rail</b> re-pulled for the Winter 2026/27 timetable (13 Dec 2026 – 15 May 2027): Cheltenham ⇄ Bristol and Cheltenham ⇄ Birmingham Mon–Fri times updated — only minute-level shifts, first/last trains unchanged. Folds in the 28 Nov check (no flight or bus changes; Girona routes still summer-only) whose automatic push had failed."],
   ["3.24","2026-11-17","Winter timetable refresh — every leg re-checked against current sources. <b>Girona ⇄ Bristol/Birmingham</b> are summer-only and have no flights Nov–Mar, so the planner no longer offers them in winter (provisional summer-2027 rows reappear from 28 Mar; to be confirmed by end Feb). <b>Barcelona ⇄ Bristol</b> and <b>Barcelona ⇄ Birmingham</b> now carry the real winter 2026/27 schedules (easyJet, Ryanair, Vueling, Jet2) in place of the expired summer rows — Jet2 BCN⇄BHX pauses 23 Nov → ~11 Feb. <b>Buses</b>: Moventis E3 Palafrugell⇄Girona confirmed (Sep 2026–Jun 2027) with correct return and weekend times; Sagalés 607 updated to its winter sheet (1 Nov–31 Mar); Moventis line 1 to Barcelona airport updated to the 1 Nov–2 Jan sheet (now 6 airport coaches a day each way). <b>A1 Flyer</b> frequency bands rebuilt from the published timetable (7–8 min daytime down to ~30 min overnight) with corrected stop names. <b>UK rail</b> still current; re-pull due just before the 13 Dec timetable change."],
   ["3.23","2026-09-05","Timetables now show <b>departure → arrival</b> for every service (arrival estimated from each route's typical journey time), and highlight the <b>sweet-spot</b> services in bold green: those departing 08:00 or later and arriving 11:00–17:00 — the civilised ones that line up with a midday/afternoon flight, no 06:15 dawn starts. Each direction surfaces its green picks up front, with the full dep→arr list behind the ‘all times’ toggle. Time chips and the source→destination labels were also given stronger, more legible colours."],
   ["3.22","2026-09-05","Bus & train timetables are far less cluttered: instead of 20+ time chips per direction, each now shows a plain-English pattern — e.g. ‘≈ hourly on the hour · 05:00–23:00’, ‘≈ hourly at :15 past’, or ‘≈ every ~25 min · 06:14–23:04’ — with the full clock-face list tucked behind a ‘all N times’ toggle. Source and destination are now shown as a bold ‘From → To’ label in an accent colour so each direction reads at a glance."],

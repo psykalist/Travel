@@ -3,6 +3,12 @@
 All notable changes to the Palafrugell ↔ Cheltenham Spa journey planner.
 Versions are also shown in-app (header badge + footer "Version history").
 
+## [3.25] — 2026-12-21
+- UK rail re-pulled for the Winter 2026/27 timetable (13 Dec 2026 – 15 May 2027).
+  Cheltenham ⇄ Bristol / Birmingham Mon–Fri times updated; only minute-level
+  shifts, first/last trains unchanged.
+- Folds in the 28 Nov check (no flight/bus changes) whose automatic push failed.
+
 ## [3.24] — 2026-11-17
 Winter timetable refresh — every leg re-checked against current sources.
 - Girona ⇄ Bristol/Birmingham are summer-only: no flights Nov–Mar, so the
